@@ -1,0 +1,6 @@
+{
+  "name": "Shop App",
+  "description": "An elegant, feature-rich Android Shop application with catalog, search, shopping cart, interactive AI assistant, and beautiful Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
